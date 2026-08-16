@@ -8,7 +8,7 @@
 * 💬 Ask me about **Mobile apps, Games, and code that almost works**
 * 📫 Reach me at **[loukiklanghi21@gmail.com](mailto:loukiklanghi21@gmail.com)**
 * 📄 Portfolio: [(https://loukik3526.github.io/Portfolio/)]
-* ⚡ Fun fact: Dart's hot reload is faster than my coffee breaks ☕⚡
+* ⚡ Fun fact: 90% of my job is Googling errors I've already Googled before
 
 <br clear="both"/>
 <h3 align="left">Connect with me:</h3>
