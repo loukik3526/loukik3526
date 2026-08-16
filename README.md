@@ -3,8 +3,8 @@
 
 <img align="right" alt="coding vibe" width="400" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZGRxYjUwbmtjdjg2OHlwaXludXlxMXhvZWttbzBkYnJtMWZla2hjYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Ws6T5PN7wHv3cY8xy8/giphy.gif">
 
-* 🔭 I'm currently working on **Flutter games**
-* 🌱 I'm currently learning **Flutter, Django backend, and Flame engine**
+* 🔭 I'm currently working on **Flutter apps**
+* 🌱 I'm currently learning **Django**, because every Flutter dev eventually needs a backend to yell at*
 * 💬 Ask me about **Mobile apps, Games, and code that almost works**
 * 📫 Reach me at **[loukiklanghi21@gmail.com](mailto:loukiklanghi21@gmail.com)**
 * 📄 Portfolio: [(https://loukik3526.github.io/Portfolio/)]
